@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mohamed Reghis | Official</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Cairo', sans-serif; transition: all 0.3s ease; }
+        body {
+            background: #0b1426 url('https://w0.peakpx.com/wallpaper/596/778/HD-wallpaper-night-mountains-snow-stars-landscape.jpg') no-repeat center center fixed;
+            background-size: cover; color: white; display: flex; justify-content: center; min-height: 100vh; overflow-x: hidden;
+        }
+        .overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(10, 15, 30, 0.7); z-index: 1; }
+        .wrapper { position: relative; z-index: 10; width: 100%; max-width: 420px; padding: 40px 20px; text-align: center; }
+        
+        .lang-switch {
+            position: absolute; top: 0; left: 0; background: rgba(255,255,255,0.1);
+            width: 45px; height: 45px; border-radius: 50%; display: flex;
+            align-items: center; justify-content: center; cursor: pointer; border: 1px solid rgba(255,255,255,0.2); font-weight: bold;
+        }
+
+        .avatar-container { position: relative; width: 130px; height: 130px; margin: 0 auto 20px; }
+        .avatar-border { width: 100%; height: 100%; border-radius: 50%; border: 3px solid #d4af37; overflow: hidden; box-shadow: 0 0 20px rgba(212, 175, 55, 0.4); }
+        .avatar-border img { width: 100%; height: 100%; object-fit: cover; }
+
+        .name, .gold-title { 
+            font-size: 26px; font-weight: bold; margin-bottom: 5px; display: inline-block;
+            background: linear-gradient(to right, #bf953f 20%, #fcf6ba 40%, #ffffff 50%, #fcf6ba 60%, #bf953f 80%);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            background-size: 200% auto; animation: shineGold 4s linear infinite;
+        }
+        @keyframes shineGold { to { background-position: 200% center; } }
+        .official-tag { color: #fcf6ba; font-size: 14px; opacity: 0.8; margin-bottom: 30px; }
+
+        .social-section { background: rgba(255, 255, 255, 0.05); border-radius: 20px; padding: 15px; margin-bottom: 25px; border: 1px solid rgba(255, 255, 255, 0.1); }
+        .social-row { display: flex; justify-content: center; gap: 15px; }
+        .social-circle { width: 55px; height: 55px; border-radius: 50%; display: flex; align-items: center; justify-content: center; text-decoration: none; overflow: hidden; }
+        .social-circle img { width: 100%; height: 100%; object-fit: cover; }
+
+        .link-card {
+            background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px);
+            border-radius: 20px; padding: 12px; margin-bottom: 15px;
+            display: flex; align-items: center; text-decoration: none; color: white; border: 1px solid rgba(255,255,255,0.1);
+        }
+        .card-icon { width: 50px; height: 50px; border-radius: 15px; display: flex; align-items: center; justify-content: center; font-size: 22px; }
+        .perfume-bg { background: linear-gradient(135deg, #d4af37, #fcf6ba); color: #000; }
+        .imdb-bg { background: #f5c518; color: #000; }
+        .card-text { flex-grow: 1; text-align: right; padding-right: 15px; }
+        .card-text h3 { font-size: 17px; margin-bottom: 2px; }
+        .card-text p { font-size: 12px; opacity: 1; color: white; }
+
+        .business-container {
+            background: rgba(255, 255, 255, 0.07); backdrop-filter: blur(15px);
+            border-radius: 25px; padding: 25px 20px; margin-top: 10px; border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .blue-text { color: #00d2ff; font-size: 15px; font-weight: bold; margin-bottom: 15px; line-height: 1.6; }
+        
+        .wa-link { color: #25d366; text-decoration: none; font-weight: bold; font-size: 18px; display: flex; align-items: center; justify-content: center; gap: 10px; background: rgba(255,255,255,0.05); padding: 15px; border-radius: 15px; border: 1px solid rgba(255,255,255,0.1); }
+
+        footer { margin-top: 40px; font-size: 11px; opacity: 0.4; padding-bottom: 20px; }
+        .snowflake { position: fixed; top: -10vh; color: white; z-index: 5; pointer-events: none; animation: fall linear forwards; }
+        @keyframes fall { to { transform: translateY(110vh); } }
+
+        body.fr { direction: ltr; }
+        body.fr .card-text { text-align: left; padding-left: 15px; padding-right: 0; }
+    </style>
+</head>
+<body id="bodyTag">
+    <div class="overlay"></div>
+    <div class="wrapper">
+        <div class="lang-switch" onclick="toggleLanguage()" id="langBtn">FR</div>
+
+        <div class="avatar-container">
+            <div class="avatar-border">
+                <img src="https://c.top4top.io/p_36494e0co0.jpg" alt="Mohamed Reghis" />
+            </div>
+        </div>
+
+        <h1 class="name" id="nameText">محمد رغيس</h1>
+        <p class="official-tag" id="bioText">الموقع الرسمي | Official Site</p>
+
+        <div class="social-section">
+            <div class="social-row">
+                <a href="https://www.tiktok.com/@reghisjoy" target="_blank" class="social-circle">
+                    <img src="https://static.vecteezy.com/system/resources/previews/016/716/450/original/tiktok-icon-free-png.png" alt="TikTok">
+                </a>
+                <a href="https://www.instagram.com/mohammed.reghis" target="_blank" class="social-circle">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram">
+                </a>
+                <a href="https://www.snapchat.com/add/reghisjoy" target="_blank" class="social-circle">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/c/c4/Snapchat_logo.svg" alt="Snapchat">
+                </a>
+            </div>
+        </div>
+
+        <a href="https://studiodesparfums-paris.fr/boutique/aksil-red-reghis" target="_blank" class="link-card">
+            <div class="card-text">
+                <h3 id="card1Title" class="gold-title">متجر Aksil Red</h3>
+                <p id="card1Desc">تسوق عطري الخاص من باريس</p>
+            </div>
+            <div class="card-icon perfume-bg"><i class="fas fa-spray-can"></i></div>
+        </a>
+
+        <a href="https://m.imdb.com/name/nm16538742/" target="_blank" class="link-card">
+            <div class="card-text">
+                <h3 id="card2Title" class="gold-title">ملف IMDB الفني</h3>
+                <p id="card2Desc">الملف الشخصي الفني العالمي</p>
+            </div>
+            <div class="card-icon imdb-bg"><i class="fab fa-imdb"></i></div>
+        </a>
+
+        <div class="business-container">
+            <p id="orderText" class="blue-text">
+                لعمل صفحتكم الخاصة وظهور كل مواقعكم عليها لا تتردد في الاتصال بنا
+            </p>
+            <div class="order-section">
+                <a href="https://wa.me/213775741287" target="_blank" class="wa-link">
+                    213775741287 <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+
+        <footer>
+            <p id="footerCopy">© 2025 جميع الحقوق محفوظة لـ <b>Mohamed Reghis</b></p>
+        </footer>
+    </div>
+
+    <script>
+        let currentLang = 'ar';
+        function toggleLanguage() {
+            const body = document.getElementById('bodyTag');
+            if (currentLang === 'ar') {
+                body.classList.add('fr'); body.style.direction = "ltr";
+                document.getElementById('langBtn').innerText = "ع";
+                document.getElementById('nameText').innerText = "Mohamed Reghis";
+                document.getElementById('bioText').innerText = "Site Officiel | Official Site";
+                document.getElementById('card1Title').innerText = "Boutique Aksil Red";
+                document.getElementById('card1Desc').innerText = "Achetez mon parfum exclusif de Paris";
+                document.getElementById('card2Title').innerText = "Profil Artistique IMDB";
+                document.getElementById('card2Desc').innerText = "Profil artistique international";
+                document.getElementById('orderText').innerText = "Pour créer votre propre page personnalisée, n'hésitez pas à nous contacter";
+                document.getElementById('footerCopy').innerHTML = "© 2025 Tous droits réservés à <b>Mohamed Reghis</b>";
+                currentLang = 'fr';
+            } else {
+                body.classList.remove('fr'); body.style.direction = "rtl";
+                document.getElementById('langBtn').innerText = "FR";
+                document.getElementById('nameText').innerText = "محمد رغيس";
+                document.getElementById('bioText').innerText = "الموقع الرسمي | Official Site";
+                document.getElementById('card1Title').innerText = "متجر Aksil Red";
+                document.getElementById('card1Desc').innerText = "تسوق عطري الخاص من باريس";
+                document.getElementById('card2Title').innerText = "ملف IMDB الفني";
+                document.getElementById('card2Desc').innerText = "الملف الشخصي الفني العالمي";
+                document.getElementById('orderText').innerText = "لعمل صفحتكم الخاصة وظهور كل مواقعكم عليها لا تتردد في الاتصال بنا";
+                document.getElementById('footerCopy').innerHTML = "© 2025 جميع الحقوق محفوظة لـ <b>Mohamed Reghis</b>";
+                currentLang = 'ar';
+            }
+        }
+
+        setInterval(() => {
+            const flake = document.createElement('div');
+            flake.classList.add('snowflake'); flake.innerHTML = '❄';
+            flake.style.left = Math.random() * 100 + 'vw';
+            flake.style.animationDuration = Math.random() * 3 + 4 + 's';
+            document.body.appendChild(flake);
+            setTimeout(() => flake.remove(), 6000);
+        }, 300);
+    </script>
+</body>
+</html>
